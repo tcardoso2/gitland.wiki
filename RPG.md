@@ -1,1 +1,9 @@
-<to fill-in>
+Hi there! This project is a work-in-progress of an Isometric HTML5 app build on top of a Sails JS engine.
+
+I'm fairly new to Sails JS but I think it's a pretty need engine which abstracts you from much of the complexity of building Web apps. It uses Node.js as a language and it is very easy to set it up and it is very lightweight. Check out more information on Sails.js [here](http://sailsjs.org).
+
+This Wiki is a work in progress so I'll be adding for now pages as I go, and will gradually think about reorganising contents.
+Meanwhile I can give you a gist of what the current work looks like:
+
+
+

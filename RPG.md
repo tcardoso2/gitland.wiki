@@ -5,6 +5,7 @@ I'm fairly new to Sails JS but I think it's a pretty need engine which abstracts
 This Wiki is a work in progress so I'll be adding for now pages as I go, and will gradually think about reorganising contents.
 
 ### Sub-pages:
+- [Client File Structure](Client-File-Structure)
 
 
 

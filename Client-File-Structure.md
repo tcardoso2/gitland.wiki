@@ -3,10 +3,10 @@ Then, by removing the default "homepage.ejs" view which comes with every Sails.j
 
 ### Client:
 (Sails App root folder)  
-==> assets/ (Folder to store all static content)  
-====> Index.html (Main page with the isometric map)  
-====>  styles/ (Folder with all the css files required)  
-====>  js/ (Folder with all the client-scripts required for the app to work)
+==> `assets/` (Folder to store all static content)  
+====> `Index.html` (Main page with the isometric map)  
+====>  `styles/` (Folder with all the css files required)  
+====>  `js/` (Folder with all the client-scripts required for the app to work)
 
 ### Server:
 (no files so far, as I am first concentrating on setting up the isometric map features, will add Node.js scripts later for the server side).

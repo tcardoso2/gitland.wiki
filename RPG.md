@@ -6,6 +6,7 @@ This Wiki is a work in progress so I'll be adding for now pages as I go, and wil
 
 ### Sub-pages:
 - [Client File Structure](Client-File-Structure)
+- [Services](Services)
 
 Here's a look of the current work:
 

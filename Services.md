@@ -12,9 +12,9 @@ This creates automatically a controller with the 2 methods mentioned below.
 * **Name**: GET request to `http://server/map/name/`
 
 ### Client-side files
-* `assets/js/svc/map_delegate.js` - This file contains a basic object which uses jquery to make service calls to the server. To call the map service from the client, include the file above and the following code snippet:
-`md = new MapDelegate();
-//calls the 'size' method service
+* `assets/js/svc/map_delegate.js` - This file contains a basic object which uses jquery to make service calls to the server. To call the map service from the client, include the file above and the following code snippet:  
+`md = new MapDelegate();  
+//calls the 'size' method service  
 md.size(function(response)) {
   alert("I've received my response!, the map has " + (response.x * response.y) + " tiles!");
 }`

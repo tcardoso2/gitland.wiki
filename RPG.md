@@ -11,7 +11,7 @@ This Wiki is a work in progress so I'll be adding for now pages as I go, and wil
 - [Services](Services)
 - [Unit Tests](Unit-Tests) (to be added soon)
 - [Usage of React](React)
-- [Npm packages][Npm-Packages]
+- [Npm packages](Npm-Packages)
 
 
 Here's a look of the current work:

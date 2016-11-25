@@ -10,6 +10,7 @@ This Wiki is a work in progress so I'll be adding for now pages as I go, and wil
 - [Functionality](Functionality)
 - [Services](Services)
 - [Unit Tests](Unit-Tests) (to be added soon)
+- [Usage of React](React)
 
 
 Here's a look of the current work:

@@ -6,7 +6,7 @@ This Wiki is a work in progress so I'll be adding for now pages as I go, and wil
 
 ### Sub-pages:
 - [Client File Structure](Client-File-Structure)
-- [Server File Structure](Server-File-Structure) (to be added soon)
+- [Server File Structure](Server-File-Structure)
 - [Functionality](Functionality)
 - [Services](Services)
 - [Unit Tests](Unit-Tests) (to be added soon)

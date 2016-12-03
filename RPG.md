@@ -11,10 +11,10 @@ This Wiki is a work in progress so I'll be adding for now pages as I go, and wil
 - [Services](Services)
 - [Unit Tests](Unit-Tests) (to be added soon)
 - [Usage of React](React)
+- [Custom Javascript Libraries](Custom Javascript Libraries)
 - [Npm packages](Npm-Packages)
 
 
 Here's a look of the current work:
 
 ![WIP - view of the Map with isometric tiles](https://scontent-sin6-1.xx.fbcdn.net/v/t1.0-9/15078617_352990168387510_4091121722322394608_n.jpg?oh=7da84f893ca57a5db6b4f7d554f67e2a&oe=58BD66AF)
-

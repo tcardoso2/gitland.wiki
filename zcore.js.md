@@ -5,7 +5,7 @@
 ** `Core.ViewPoint`: (In progress...);  
 ** `Core.ImageMapObjectFactory`: A library which contains and manages the map visual elements;  
 ** `Core.Scene`: A library which manages the scene similar to a acting stageL (In progress);  
-** `Core.Placeholder`:  
-** `Core.SceneTools`:  
-** `Core.SpriteSheets`:  
+** `Core.Placeholder`:  (In progress...);  
+** `Core.SceneTools`: (In progress...);  
+** `Core.SpriteSheets`:  (In progress...);  
 ** `Core.Math`: A generic math library for handling the isometric elements in the map.
